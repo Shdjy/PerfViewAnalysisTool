@@ -1,0 +1,95 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "PerfViewAnalysisTool/1.0.0": {
+        "dependencies": {
+          "Microsoft.Diagnostics.FastSerialization": "3.1.28.0",
+          "Microsoft.Diagnostics.Tracing.TraceEvent": "3.1.28.0",
+          "System.Collections.Immutable": "9.0.0.0",
+          "System.Reflection.Metadata": "9.0.0.0",
+          "System.Runtime.CompilerServices.Unsafe": "6.0.0.0"
+        },
+        "runtime": {
+          "PerfViewAnalysisTool.dll": {}
+        }
+      },
+      "Microsoft.Diagnostics.FastSerialization/3.1.28.0": {
+        "runtime": {
+          "Microsoft.Diagnostics.FastSerialization.dll": {
+            "assemblyVersion": "3.1.28.0",
+            "fileVersion": "3.1.28.0"
+          }
+        }
+      },
+      "Microsoft.Diagnostics.Tracing.TraceEvent/3.1.28.0": {
+        "runtime": {
+          "Microsoft.Diagnostics.Tracing.TraceEvent.dll": {
+            "assemblyVersion": "3.1.28.0",
+            "fileVersion": "3.1.28.0"
+          }
+        }
+      },
+      "System.Collections.Immutable/9.0.0.0": {
+        "runtime": {
+          "System.Collections.Immutable.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.825.36511"
+          }
+        }
+      },
+      "System.Reflection.Metadata/9.0.0.0": {
+        "runtime": {
+          "System.Reflection.Metadata.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.825.36511"
+          }
+        }
+      },
+      "System.Runtime.CompilerServices.Unsafe/6.0.0.0": {
+        "runtime": {
+          "System.Runtime.CompilerServices.Unsafe.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.100.225.20307"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PerfViewAnalysisTool/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Diagnostics.FastSerialization/3.1.28.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Diagnostics.Tracing.TraceEvent/3.1.28.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.Collections.Immutable/9.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.Reflection.Metadata/9.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.Runtime.CompilerServices.Unsafe/6.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
